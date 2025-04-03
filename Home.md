@@ -2,18 +2,16 @@ Welcome to the spatial wiki!
 
 This repo consists of all the work related to geo spatial support
 
-This Flask-based microservice captures and stores geographical spatial data (latitude, longitude, city, country) received from mobile or web clients.
-
 ## Features:
 - Capture and process latitude and longitude.
-- Store data in a relational database (e.g., SQLite for local testing or PostgreSQL for production).
+- Store data in a relational database.
 - Provide a REST endpoint to capture or get location information.
 - Provide a REST endpoint to get top 'N' nearest neighbour's location for a given location.
 
 ## Project Structure:
 - **app.py**: Main application file with route definitions.
 - **config.py**: Configuration settings for the application.
-- **extensions.py**: Initializes Flask extensions (SQLAlchemy for database management).
+- **extensions.py**: Initializes Flask extensions.
 - **models.py**: Defines database models.
 - **location.py**: Contains the logic for processing and storing the location data.
 - **util.py**: Helper file for spatial calculations.
