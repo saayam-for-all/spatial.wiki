@@ -20,8 +20,8 @@ This repo consists of all the work related to geo spatial support
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/geo-location-service.git
-   cd geo-location-service
+   git clone https://github.com/saayam-for-all/spatial.git
+   cd spatial
 
 2.	Create a virtual environment:
     ```bash
