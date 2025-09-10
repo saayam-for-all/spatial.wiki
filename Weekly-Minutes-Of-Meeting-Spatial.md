@@ -5,7 +5,7 @@ Meeting Date :- Tue Sep 9,2025
 
 📄 Minutes of Meeting (MoM)
 
-*** Agenda**
+Agenda
 * Review ongoing issues and assignments
 * Clarify inactive members and cleanup task ownership
 * Discuss database updates and GIS tasks
@@ -13,19 +13,19 @@ Meeting Date :- Tue Sep 9,2025
 * Confirm team membership and onboarding issues
 * Track timeline for MVP release
 
-*** Key Discussions**
+Key Discussions
 * Some issues had inactive members still assigned. Decision to remove inactive names and reassign to active contributors.
 * Database clearification updates are pending, Pallavi’s approval needed.
 * Some Lambda issues (nearest volunteer location, evict record logic) were moved to backlog.
 * Deployment tasks assigned to Sumit and others.
 
-*** Decisions**
+Decisions
 * Remove inactive members from issues (except a few uncertain cases).
 * Reassign tasks to current active contributors.
 * Keep unclear tasks in backlog for now.
 * Database update to be completed by tomorrow; escalation if delayed.
 
-*** Action Items**
+Action Items
 * Work on Lambda onboarding and deployment tasks.
 * Complete GIS table updates by tomorrow,coordinate with Pallavi.
 * Cross-check timesheet tomorrow and clean up inactive members.
