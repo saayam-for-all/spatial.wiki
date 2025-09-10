@@ -1,4 +1,4 @@
-Table of Contents 
+# Table of Contents 
 
 * Team meetings are scheduled on Tuesday at 4 PM PST.    
 Meeting Date :- Tue Sep 9,2025
