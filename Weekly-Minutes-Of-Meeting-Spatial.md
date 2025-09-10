@@ -30,4 +30,3 @@ Meeting Date :- Tue Sep 9,2025
 * Complete GIS table updates by tomorrow,coordinate with Pallavi.
 * Cross-check timesheet tomorrow and clean up inactive members.
 * Follow up with DevOps for pending GitHub access requests.
-* Speaker1 — Escalate database update to Rob if not resolved tomorrow.
