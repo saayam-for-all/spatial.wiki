@@ -1,9 +1,11 @@
 # Table of Contents 
 
 * Team meetings are scheduled on Tuesday at 4 PM PST.    
+
+## 📄 Minutes of Meeting (MoM)
+
 * # Meeting Date :- Tue Sep 9,2025
 
-📄 Minutes of Meeting (MoM)
 
 Agenda
 * Review ongoing issues and assignments
