@@ -1,7 +1,7 @@
 # Table of Contents 
 
 * Team meetings are scheduled on Tuesday at 4 PM PST.    
-Meeting Date :- Tue Sep 9,2025
+* # Meeting Date :- Tue Sep 9,2025
 
 📄 Minutes of Meeting (MoM)
 
@@ -30,3 +30,6 @@ Action Items
 * Complete GIS table updates by tomorrow,coordinate with Pallavi.
 * Cross-check timesheet tomorrow and clean up inactive members.
 * Follow up with DevOps for pending GitHub access requests.
+
+
+* # Meeting Date :- Tue Sep 9,2025
