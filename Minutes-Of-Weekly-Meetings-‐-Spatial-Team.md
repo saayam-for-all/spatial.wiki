@@ -8,7 +8,7 @@ The minutes of each meeting will be documented and uploaded to the respective re
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
 
-## Meeting Date :- Tue Sep 16,2025
+## Meeting Date :- Tue Sep 16,2025, 04:00 PM (PST)
 
 ## Meeting Lead :- 
 
