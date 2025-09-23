@@ -26,8 +26,7 @@ Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standar
 * Sumeet Khedkar
 
 
-Agenda
-* Dev setup (Python scripts vs notebooks; editor choice)	
+Agenda	
 * Reuse & onboarding (templates/env files)
 * Spatial domain & MVP scope
 * Request flow (categories, request type, i18n/IDs)
@@ -52,7 +51,6 @@ Decisions
 * Use REST for now; revisit WebSockets later if required.
 
 Action Items 
-* Confirm FE→BE integration sends IDs/enums for request_type, priority, helper_category_id.
 * Publish canonical enum registry and request-creation API schema.
 * Draft sequence and swimlane diagrams for request lifecycle (create → route → assign; remote vs in-person).
 * Provide starter templates (Python service & Spring Boot) with env files and a quick-start README.
