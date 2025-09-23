@@ -1,4 +1,10 @@
-# Welcome to the Spatial Team Wiki
+# Welcome to the Spatial Team Wiki !
+
+### Purpose
+This document server as a structured record of our weekly meeting capturing key dicussions, attendees, decisiosns and action items. By maintaining a clear and organized log we ensure transparency, accountability and continuity across our team's activities.
+
+### Scope & Accessibility
+The minutes of each meeting will be documented and uploaded to the respective repository's wiki tab for easy reference. This documentation is publicly visible to maintain openness and facilitate collaboration.
 
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
