@@ -1,6 +1,7 @@
-# Table of Contents 
+# Welcome to the Spatial Team Wiki
 
-* Team meetings are scheduled on Tuesday at 4 PM PST.    
+*###  Meeting Schedule
+Team meetings are scheduled on Tuesday at 4 PM PST.    
 
 ## 📄 Minutes of Meeting (MoM)
 
