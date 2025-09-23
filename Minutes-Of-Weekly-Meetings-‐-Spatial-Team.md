@@ -42,37 +42,37 @@ Action Items
 ## Meeting Date :- Tue Sep 16,2025
 
 Agenda
-* 1.Dev setup (Python scripts vs notebooks; editor choice)	
-* 2.Reuse & onboarding (templates/env files)
-* 3.Spatial domain & MVP scope
-* 4.Request flow (categories, request type, i18n/IDs)
-* 5.Architecture (REST vs WebSocket)
-* 6.Documentation & design rigor (DDD, diagrams)
+* Dev setup (Python scripts vs notebooks; editor choice)	
+* Reuse & onboarding (templates/env files)
+* Spatial domain & MVP scope
+* Request flow (categories, request type, i18n/IDs)
+* Architecture (REST vs WebSocket)
+* Documentation & design rigor (DDD, diagrams)
 
 Key Discussion Points
-* •Use plain Python scripts for most work; any editor is fine (VS Code common).
-* •Prioritize reuse: share starter templates and environment files so newcomers don’t start from scratch.
-* •Spatial team is the location backbone: capture volunteer lat/long and enable nearby matching.
-* •MVP focuses on volunteers and in-person flow; location is required only when request type = in-person.
-* •Front-end must send IDs/enums, not labels (e.g., helper_category_id, request_type, priority); labels are i18n UI only.
-* •REST-first APIs: POST to create requests; consider WebSockets only if true bi-directional updates are needed.
-* •Apply Domain-Driven Design; produce flow diagrams, sequence diagrams, and swimlanes for the request lifecycle.
-* •Team should be able to explain the domain crisply (beneficiaries, volunteers, volunteer orgs, donors).
+* Use plain Python scripts for most work; any editor is fine (VS Code common).
+* Prioritize reuse: share starter templates and environment files so newcomers don’t start from scratch.
+* Spatial team is the location backbone: capture volunteer lat/long and enable nearby matching.
+* MVP focuses on volunteers and in-person flow; location is required only when request type = in-person.
+* Front-end must send IDs/enums, not labels (e.g., helper_category_id, request_type, priority); labels are i18n UI only.
+* REST-first APIs: POST to create requests; consider WebSockets only if true bi-directional updates are needed.
+* Apply Domain-Driven Design; produce flow diagrams, sequence diagrams, and swimlanes for the request lifecycle.
+* Team should be able to explain the domain crisply (beneficiaries, volunteers, volunteer orgs, donors).
 
 Decisions
-* •Standardize on Python scripts (not heavy notebooks); editor flexible.
-* •Establish shared templates & env files to speed onboarding.
-* •Proceed with a volunteer-focused MVP for spatial matching.
-* •IDs/enums are the source of truth across services; i18n stays in the UI layer.
-* •Use REST for now; revisit WebSockets later if required.
+* Standardize on Python scripts (not heavy notebooks); editor flexible.
+* Establish shared templates & env files to speed onboarding.
+* Proceed with a volunteer-focused MVP for spatial matching.
+* IDs/enums are the source of truth across services; i18n stays in the UI layer.
+* Use REST for now; revisit WebSockets later if required.
 
 Action Items 
-* 1.Confirm FE→BE integration sends IDs/enums for request_type, priority, helper_category_id.
-* 2.Publish canonical enum registry and request-creation API schema.
-* 3.Draft sequence and swimlane diagrams for request lifecycle (create → route → assign; remote vs in-person).
-* 4.Provide starter templates (Python service & Spring Boot) with env files and a quick-start README.
-* 5.Implement basic spatial service to capture volunteer coordinates and support nearby-volunteer queries.
-* 6.Host a brief knowledge session on REST vs WebSockets, DDD basics, and the end-to-end request flow.
+* Confirm FE→BE integration sends IDs/enums for request_type, priority, helper_category_id.
+* Publish canonical enum registry and request-creation API schema.
+* Draft sequence and swimlane diagrams for request lifecycle (create → route → assign; remote vs in-person).
+* Provide starter templates (Python service & Spring Boot) with env files and a quick-start README.
+* Implement basic spatial service to capture volunteer coordinates and support nearby-volunteer queries.
+* Host a brief knowledge session on REST vs WebSockets, DDD basics, and the end-to-end request flow.
 
 Next Steps
 * Circulate the API/schema and diagrams for review and sign-off.
