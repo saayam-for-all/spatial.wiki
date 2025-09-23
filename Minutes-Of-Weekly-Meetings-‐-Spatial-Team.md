@@ -1,7 +1,7 @@
 # Welcome to the Spatial Team Wiki
 
-*###  Meeting Schedule
-Team meetings are scheduled on Tuesday at 4 PM PST.    
+###  Meeting Schedule
+Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
 
 ## 📄 Minutes of Meeting (MoM)
 
