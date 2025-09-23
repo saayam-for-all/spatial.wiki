@@ -1,5 +1,4 @@
 # Welcome to the Spatial Team Wiki !
-
 ### Purpose
 This document server as a structured record of our weekly meeting capturing key dicussions, attendees, decisiosns and action items. By maintaining a clear and organized log we ensure transparency, accountability and continuity across our team's activities.
 
@@ -9,7 +8,10 @@ The minutes of each meeting will be documented and uploaded to the respective re
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
 
-## Meeting Date :- Tue Sep 9,2025
+## Meeting Date and Time :- Tue Sep 9,2025, 04:00 PM (PST)
+
+## Meeting Lead :- Shilpesh Mistry 
+## Attendees :- 
 
 
 Agenda
