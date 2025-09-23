@@ -11,7 +11,7 @@ Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standar
 
 ### 📄 Minutes of Meeting (MoM)
 
-* # Meeting Date :- Tue Sep 9,2025
+# Meeting Date :- Tue Sep 9,2025
 
 
 Agenda
@@ -41,4 +41,4 @@ Action Items
 * Follow up with DevOps for pending GitHub access requests.
 
 
-* # Meeting Date :- Tue Sep 16,2025
+# Meeting Date :- Tue Sep 16,2025
