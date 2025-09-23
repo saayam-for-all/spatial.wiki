@@ -16,13 +16,13 @@ Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standar
 
  ## Attendees :- 
                 
-Anusha Girish Ibrampur
-Dhruv Sati 
-Harsha Vasinenku
-Sayantan Shaw
-Vidhi Upadhyay
-Srijan Sareen 
-Sumeet Khedkar
+1. Anusha Girish Ibrampur
+1. Dhruv Sati 
+1. Harsha Vasinenku
+1. Sayantan Shaw
+1. Vidhi Upadhyay
+1. Srijan Sareen 
+1. Sumeet Khedkar
 
 Agenda
 * Review ongoing issues and assignments
