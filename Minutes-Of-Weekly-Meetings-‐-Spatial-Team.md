@@ -10,11 +10,11 @@ Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standar
 
 ## Meeting Date :- Tue Sep 16,2025, 04:00 PM (PST)
 
-## Meeting Lead :- 
+### Meeting Lead :- 
 
  Shilpesh Mistry 
 
- ## Attendees :- 
+### Attendees :- 
                 
 * Anusha Girish Ibrampur
 * Dhruv Sati 
