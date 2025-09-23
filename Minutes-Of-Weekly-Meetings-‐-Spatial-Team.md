@@ -16,7 +16,7 @@ Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standar
 
 ### Attendees :- 
                 
-* Rao 
+* Rao Bhethanabotla
 * Anusha Girish Ibrampur
 * Dhruv Sati 
 * Harsha Vasinenku
