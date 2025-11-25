@@ -9,6 +9,66 @@ The minutes of each meeting will be documented and uploaded to the respective re
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
 
 
+## Meeting Date :- Thursday Nov 13th(Since Tuesday was an off on the ocassion of Veterans Day) 
+
+### Meeting Lead :-
+
+Anusha Girish Ibrampur
+### Attendees :- 
+
+* Ashwini Bailangadi
+* Anusha Girish Ibrampur
+* Dhruv Sati 
+* Shilpesh Mistry
+* Harsha Vasinenku
+* Vidhi Upadhyay
+
+Agenda
+
+* Review MVP page structure and required clean-up across Netlify test site
+* Identify where spatial microservices are used across UI pages
+* Assign correction tasks for MVP table updates
+* Onboard new team member and clarify testing workflow
+* Define expectations for manual testing of spatial APIs
+* Discuss API behavior, validations, helper files, and Lambda integration
+* Review deployment flow, required access requests, and remaining tasks for MVP
+* Align on error code standardization and upcoming communication microservice
+* Set timelines and branch-merge expectations for MVP completion
+
+
+Key Discussion Points
+* Clean-up required on the MVP page to remove incorrect spatial entries and align microservice usage accurately.
+* Spatial microservices must appear only on UI pages where their logic is directly invoked.
+* Two spatial APIs are ready and require testing before merging into the development branch.
+* Manual testing will be performed using Postman, curl commands, and AWS API Gateway once access is granted.
+* New tester onboarding includes reviewing branches, writing test cases, and validating API error handling.
+* Confusion around helper files and unused Lambda scripts must be resolved through cleanup after merge.
+* Error codes need standardization following the new range beginning at 10,000 for this microservice.
+* Distance conversion logic (meters → km/miles) and calamity “donut radius” logic must be implemented.
+* AWS access issues for Lambda, API Gateway, and MVP table editing require DevSecOps intervention.
+* Final integration steps include merging code, deploying to AWS, coordinating with frontend/request teams, and documenting APIs.
+
+Decisions
+
+* Spatial microservice will be listed only on pages where it is actually invoked in workflow.
+* MVP page will be corrected page-by-page to remove unnecessary geospatial entries.
+* Manual testing will be performed on the test branch using Postman and curl before merge.
+* Helper files not used by the app will be removed during final cleanup.
+* Spatial error codes will follow a new standardized numbering range (starting 10,000+).
+* Distance-unit conversion and calamity-radius logic must be added to the API.
+* Deployment to AWS will run in parallel while local testing continues.
+* Separate shared email ID will be created for stable JWT token generation in Postman.
+
+Next Steps
+
+* Confirm access permissions for API Gateway and Lambda for new testers within 24–48 hours.
+* Complete MVP table corrections and page clean-up by the end of day.
+* Finalize branch merges and complete two-developer testing for both APIs.
+* Deploy updated APIs to AWS and conduct end-to-end validation.
+* Begin coordination with UI and request teams for integration and workflow testing.
+* Review and update error codes, distance logic, and calamity radius support before final MVP freeze.
+* Prepare for transition to the upcoming communication microservice after spatial MVP delivery.
+
 ## Meeting Date :- Tue Nov 4th ,2025, 04:00 PM (PST)
 
 ### Meeting Lead :-
