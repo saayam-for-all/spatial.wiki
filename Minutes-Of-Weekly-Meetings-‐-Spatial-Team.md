@@ -8,6 +8,65 @@ The minutes of each meeting will be documented and uploaded to the respective re
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
 
+## Meeting Date :- Tue Oct 14 ,2025, 04:00 PM (PST)
+
+### Meeting Lead :-
+
+Anusha Girish Ibrampur 
+### Attendees :- 
+
+* Rao Bhethanabotla
+* Anusha Girish Ibrampur
+* Dhruv Sati 
+* Shilpesh Mistry
+* Harsha Vasinenku
+* Vidhi Upadhyay
+
+Agenda
+
+* Review of new user and volunteer location tables
+* Demonstration of database schema, triggers, and indexes
+* Education on SQL standards, NoSQL types, and system architecture
+* Discussion on Cognito roles, user groups, and API behavior
+* Clarification on table access, permissions, and DDL/DML responsibilities
+* Define spatial team API requirements for location updates and volunteer matching
+* Align expectations for testing, unit test cases, and upcoming migration steps
+
+Key Discussion Points
+* Reviewed the challenges in coordinating team progress and managing unresponsive members.
+* Discussed matrix management and the role of project managers without formal authority.
+* Highlighted creation of user and volunteer location tables with geographic fields, triggers, and indexes.
+* Explained SQL standards, NoSQL categories, and differences across database technologies.
+* Walked through schema design decisions for separating user and volunteer location data.
+* Reviewed cloud architecture, RDS cost management, subnet placement, and multi-environment setup.
+* Discussed caching, content delivery networks, and system behavior under high-load scenarios.
+* Addressed permission issues preventing access to new tables and clarified privilege management.
+* Differentiated DDL vs. DML responsibilities and the need for microservice-specific grants.
+* Identified need for API-level logic for updating user and volunteer locations at different intervals.
+* Discussed unit testing requirements for validating triggers, inserts, and table behavior.
+* Reviewed Cognito groups, JWT role mapping, and how user roles inform spatial flows.
+* Defined spatial API requirements for updating volunteer locations and retrieving nearby volunteers.
+* Clarified use of longitude/latitude, radius parameters, and spatial queries for matching.
+* Emphasized timeline urgency for dev/QA/stage/prod environment readiness before year-end.
+
+Decisions
+
+* Location tables for users and volunteers will remain separate due to differing update frequencies and API behavior.
+* Geographic fields will be stored using POINT datatypes (longitude + latitude).
+* API logic will determine when to update user vs. volunteer location data.
+* Database team will manage all DDL operations; microservices will only perform DML.
+* Permissions will be tightened, and newly created tables must explicitly grant access to required service accounts.
+* Spatial team will use longitude, latitude, and configurable radius values to implement nearby-volunteer matching.
+* Dev environment will keep RDS public for development convenience; QA and above will move to private subnets.
+
+Next Steps
+
+* Database team will finalize permissions and share updated schema + sample scripts.
+* Spatial team will begin integrating API calls with the new location tables.
+* DevSecOps will prepare the QA environment, ensuring RDS is moved to a secure private subnet.
+* Teams will align on expected data formats and test the full trigger flow using pgAdmin.
+* Frontend will integrate the role-based logic ensuring location updates are triggered only for designated roles.
+* Follow-up meeting will review unit test results and validate API-to-database interactions.
 
 ## Meeting Date :- Tue Sep 30,2025, 04:00 PM (PST)
 
@@ -22,6 +81,9 @@ Dhruv Sati
 * Dhruv Sati 
 * Harsha Vasinenku
 * Vidhi Upadhyay
+* Shilpesh Mistry 
+
+
 
 Agenda
 * Understand end-user workflows of Uber and DoorDash to support system design
