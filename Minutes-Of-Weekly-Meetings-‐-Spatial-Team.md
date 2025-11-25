@@ -8,6 +8,51 @@ The minutes of each meeting will be documented and uploaded to the respective re
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
 
+
+## Meeting Date :- Tue Sep 30,2025, 04:00 PM (PST)
+
+### Meeting Lead :-
+
+Dhruv Sati 
+
+### Attendees :- 
+
+* Rao Bhethanabotla
+* Anusha Girish Ibrampur
+* Dhruv Sati 
+* Harsha Vasinenku
+* Vidhi Upadhyay
+
+Agenda
+* Understand end-user workflows of Uber and DoorDash to support system design
+* Discuss spatial logic for “in-person” help request feature
+* Review UX best practices for action-based button labels
+* Identify and respond to Cognito login failure
+* Align spatial team responsibilities with frontend needs
+
+Key Discussion Points
+* Discussed the full user journey of ride-sharing apps to understand end-to-end system flow.
+* Reviewed food delivery flow and the impact of distance on delivery time, quality, and feasibility.
+* Highlighted the need for developers to think from an end-user perspective across all scenarios.
+* Compared workflows of ride requests vs. food delivery to understand differing system logic.
+* Addressed a critical login failure in the Cognito dev environment requiring escalation.
+* Emphasized UX best practice that button labels must reflect clear action intent.
+* Connected Uber-like spatial logic to the help-request assignment flow in the current application.
+
+Decisions
+
+* All members must watch the Uber System Design video before the next meeting.
+* Cognito issue will be treated as high severity and escalated immediately.
+* Spatial logic will incorporate configurable parameters for distance, time, and service radius.
+
+Next Steps
+
+* SWAT/DevSecOps team to provide root cause analysis and restoration timeline for Cognito.
+* Spatial team to schedule discussion with frontend team for integration alignment.
+* Review Uber system design learnings and prepare questions for next meeting.
+* Continue refining help request assignment logic based on location and service rules.
+
+
 ## Meeting Date :- Tue Sep 16,2025, 04:00 PM (PST)
 
 ### Meeting Lead :- 
