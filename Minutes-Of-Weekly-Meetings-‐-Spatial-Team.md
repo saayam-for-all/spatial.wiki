@@ -8,8 +8,7 @@ The minutes of each meeting will be documented and uploaded to the respective re
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
 
-
-## Meeting Date :- Thursday Nov 13th(Since Tuesday was an off on the ocassion of Veterans Day) 
+## Meeting Date :- Thursday Nov 13th(Since Tuesday was an off on the ocassion of Veterans Day), 04:00 PM (PST)
 
 ### Meeting Lead :-
 
@@ -128,6 +127,74 @@ Next Steps
 * DevSecOps to advise on ElastiCache cost handling and required permissions.
 * Team members who have completed spatial tasks will begin assisting frontend for remaining UI flows.
 * Regular follow-up with stakeholders to determine integration readiness and unblock dependencies.
+
+## Meeting Date :- Tue Nov 28th ,2025, 04:00 PM (PST)
+
+### Meeting Lead :-
+
+Dhruv Sati 
+### Attendees :- 
+* Ashwini Bailangadi 
+* Anusha Girish Ibrampur
+* Dhruv Sati 
+* Shilpesh Mistry
+* Harsha Vasinenku
+* Vidhi Upadhyay
+
+Agenda
+
+* Review progress on spatial APIs after securing API Gateway
+* Clarify integration dependencies with frontend and request microservice
+* Discuss branch readiness, testing responsibilities, and outstanding code updates
+* Align team expectations before MVP page-level cleanup and tester onboarding
+* Identify pre-requirements for AWS-side testing and deployment
+
+Key Discussion Points
+
+* Spatial API security using Cognito authorizer was reviewed, confirming JWT token requirement for public-facing endpoints.
+
+* Both APIs (update volunteer location & find volunteers) are functionally ready but require Postman-level external validation.
+
+* Integration with frontend/request teams depends on confirming API behavior within dev environment.
+
+* Discussion highlighted the need for clearer separation between Lambda helper files and core business logic.
+
+* Team identified the need to finalize custom error handling framework before merging branches.
+
+* Code branches were not yet merged into the test branch due to pending developer self-testing.
+
+* Team acknowledged the need for two independent verifications before moving code to the development branch.
+
+* Deployment plan was outlined: local testing → test branch → development branch → AWS Lambda → API Gateway integration.
+
+* Need for proper documentation of API inputs/outputs was raised to help downstream teams integrate smoothly.
+
+* Recognized upcoming need for AWS access (API Gateway + Lambda) for testers once code reaches dev environment.
+
+* Team agreed to standardize distance units internally and expose user-friendly units through API responses.
+
+* Alignment was made that calamity-mode radius filtering would need dedicated logic before final MVP closure.
+
+Decisions
+
+* API Gateway security (JWT + Cognito authorizer) remains mandatory and must be validated through Postman.
+
+* Developers must complete local testing before raising pull requests to move code into test branch.
+
+* Documentation draft for both spatial APIs must begin before integration starts.
+
+* Error handling will follow a unified structure, to be finalized closer to branch merge.
+
+* Helper Lambda files that are irrelevant will be removed after code stabilization.
+
+
+Next Steps
+
+* Merge both APIs into test branch once developer testing is completed.
+* Conduct dual manual testing of both APIs prior to moving them into development.
+* After dev merge, deploy APIs to AWS Lambda and test via API Gateway & Postman.
+* Begin preparing for integration with UI and request microservices.
+* Finalize error code conventions and distance/calamity logic before MVP lock.
 
 ## Meeting Date :- Tue Oct 14 ,2025, 04:00 PM (PST)
 
