@@ -8,6 +8,67 @@ The minutes of each meeting will be documented and uploaded to the respective re
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
 
+
+## Meeting Date :- Tue Nov 4th ,2025, 04:00 PM (PST)
+
+### Meeting Lead :-
+
+Dhruv Sati 
+### Attendees :- 
+
+* Rao Bhethanabotla
+* Anusha Girish Ibrampur
+* Dhruv Sati 
+* Shilpesh Mistry
+* Harsha Vasinenku
+* Vidhi Upadhyay
+
+Agenda
+
+* Review readiness of two spatial microservice APIs
+* Clarify JWT token requirements and API security
+* Validate API Gateway configuration, authorizers, and stage creation
+* Discuss integration workflow with frontend and request microservice
+* Review Lambda deployment, testing approach, and use of Parameter Store
+* Discuss ElastiCache use case, cost management, and environment readiness
+* Align next tasks and cross-team support responsibilities
+
+Key Discussion Points
+
+* Confirmed that both spatial APIs are functionally complete aside from minor code housekeeping.
+* Highlighted the need for JWT token authentication for APIs exposed through API Gateway.
+* Discussed API Gateway configuration, including Cognito authorizers and stage creation.
+* Identified challenges testing the API via Postman despite successful internal AWS Gateway tests.
+* Clarified that API protection requires mapping to the correct dev user pool authorizer.
+* Reviewed Lambda deployment flow: packaging code, attaching to API, and enabling security.
+* Discussed limitation with creating test users due to phone number/e-mail requirements.
+* Confirmed that request microservice may invoke the Lambda directly or via API Gateway.
+* Described remaining work: designing custom error codes, validating responses, and completing unit-level fixes.
+* Discussed upcoming use of Parameter Store to replace hardcoded database credentials.
+* Explored ElastiCache as optional optimization for location update checks but raised cost concerns.
+* Identified need to coordinate with DevSecOps regarding ElastiCache shutdown during idle hours.
+* Emphasized prioritizing end-to-end integration testing with frontend and request teams.
+* Discussed expectation to support other teams (web app, mobile app) once spatial tasks are stable.
+* Encouraged continuous tracking of other stakeholder readiness for full integration.
+
+Decisions
+
+* JWT-secured API will remain mandatory for volunteer location update since it's accessed by web/mobile clients.
+* API Gateway will use the existing Cognito dev user pool as the authorizer for secured endpoints.
+* Team will engage frontend owners to integrate and test API invocation from their environment.
+* Request microservice may directly invoke Lambda if ARM reference is provided, bypassing API Gateway.
+* Parameter Store will be mandatory for database credentials starting in QA; no hardcoded values allowed.
+* ElastiCache usage will proceed only if cost optimization steps are validated with DevSecOps.
+* Spatial microservice is considered technically complete pending integration confirmation.
+
+Next Steps
+
+* Spatial team will validate both APIs end-to-end with frontend and request microservices.
+* Parameter Store integration will be implemented before QA environment rollout.
+* DevSecOps to advise on ElastiCache cost handling and required permissions.
+* Team members who have completed spatial tasks will begin assisting frontend for remaining UI flows.
+* Regular follow-up with stakeholders to determine integration readiness and unblock dependencies.
+
 ## Meeting Date :- Tue Oct 14 ,2025, 04:00 PM (PST)
 
 ### Meeting Lead :-
