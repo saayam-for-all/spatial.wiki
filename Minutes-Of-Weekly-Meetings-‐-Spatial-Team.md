@@ -21,6 +21,7 @@ Anusha Girish Ibrampur
 * Shilpesh Mistry
 * Harsha Vasinenku
 * Vidhi Upadhyay
+* Sumeet Khedkar 
 
 Agenda
 
@@ -81,6 +82,7 @@ Dhruv Sati
 * Shilpesh Mistry
 * Harsha Vasinenku
 * Vidhi Upadhyay
+* Sumeet Khedkar 
 
 Agenda
 
@@ -140,6 +142,7 @@ Dhruv Sati
 * Shilpesh Mistry
 * Harsha Vasinenku
 * Vidhi Upadhyay
+* Sumeet Khedkar 
 
 Agenda
 
@@ -152,39 +155,24 @@ Agenda
 Key Discussion Points
 
 * Spatial API security using Cognito authorizer was reviewed, confirming JWT token requirement for public-facing endpoints.
-
 * Both APIs (update volunteer location & find volunteers) are functionally ready but require Postman-level external validation.
-
 * Integration with frontend/request teams depends on confirming API behavior within dev environment.
-
 * Discussion highlighted the need for clearer separation between Lambda helper files and core business logic.
-
 * Team identified the need to finalize custom error handling framework before merging branches.
-
 * Code branches were not yet merged into the test branch due to pending developer self-testing.
-
 * Team acknowledged the need for two independent verifications before moving code to the development branch.
-
 * Deployment plan was outlined: local testing → test branch → development branch → AWS Lambda → API Gateway integration.
-
 * Need for proper documentation of API inputs/outputs was raised to help downstream teams integrate smoothly.
-
 * Recognized upcoming need for AWS access (API Gateway + Lambda) for testers once code reaches dev environment.
-
 * Team agreed to standardize distance units internally and expose user-friendly units through API responses.
-
 * Alignment was made that calamity-mode radius filtering would need dedicated logic before final MVP closure.
 
 Decisions
 
 * API Gateway security (JWT + Cognito authorizer) remains mandatory and must be validated through Postman.
-
 * Developers must complete local testing before raising pull requests to move code into test branch.
-
 * Documentation draft for both spatial APIs must begin before integration starts.
-
 * Error handling will follow a unified structure, to be finalized closer to branch merge.
-
 * Helper Lambda files that are irrelevant will be removed after code stabilization.
 
 
@@ -209,7 +197,7 @@ Anusha Girish Ibrampur
 * Shilpesh Mistry
 * Harsha Vasinenku
 * Vidhi Upadhyay
-
+* Sumeet Khedkar 
 Agenda
 
 * Review of new user and volunteer location tables
@@ -270,7 +258,7 @@ Dhruv Sati
 * Harsha Vasinenku
 * Vidhi Upadhyay
 * Shilpesh Mistry 
-
+* Sumeet Khedkar 
 
 
 Agenda
