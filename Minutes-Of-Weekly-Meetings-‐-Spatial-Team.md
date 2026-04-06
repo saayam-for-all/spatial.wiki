@@ -6,7 +6,58 @@ This document server as a structured record of our weekly meeting capturing key 
 The minutes of each meeting will be documented and uploaded to the respective repository's wiki tab for easy reference. This documentation is publicly visible to maintain openness and facilitate collaboration.
 
 ###  Meeting Schedule
-Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA) 
+Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA)
+
+## Meeting Date :- Tuesday March 31st, 04:00 PM (PST)
+
+## Meeting Lead :- 
+
+Sugandha Agrawal 
+
+### Attendees :- 
+
+* Bhumi Kakade
+* Harsha Vasinenku
+* Ashwini Bailangadi
+* Divya Narahari
+* Chaitanya Kharche
+
+Agenda
+
+* Review progress on API integration and AWS tasks
+* Assign testing responsibilities and demo timelines
+* Onboard project manager on Kanban tracking
+* Discuss API updates for GPS based inputs
+* Plan next steps for testing, demo, and feature development
+
+Key Discussion Points
+
+* AWS integration coding is completed; testing and deployment are pending.
+* API integration with frontend is completed, but testing is still pending.
+* Testing responsibility needs reassignment due to bandwidth constraints.
+* Curl-based test cases need to be created for backend validation.
+* Demo initially planned for Thursday is postponed to Friday or next week.
+* API input requirement updated from city-based to GPS-based coordinates.
+* New feature (volunteer location visualization) assigned but not yet started.
+* Backend API should be developed independently using dummy frontend before integration.
+* API expected to return updated coordinates at regular intervals (2–3 minutes)
+
+Decisions
+
+* Testing will be completed before demo and must not be delayed further.
+* Demo will be conducted on Friday (or next week if required, but no further delay).
+* Kanban board will be used for tracking all tasks and updates during meetings.
+* Backend development will proceed independently of frontend dependencies.
+
+Next Steps
+
+* Assign testing to a team member and complete it within this week.
+* Prepare and deliver demo (target: Friday or next scheduled session).
+* Complete AWS testing and Lambda deployment.
+* Begin development of GPS based API changes.
+* Start work on volunteer location visualization feature.
+* Create curl-based test cases for APIs.
+
 
 ## Meeting Date :- Thursday Nov 13th(Since Tuesday was an off on the ocassion of Veterans Day), 04:00 PM (PST)
 
