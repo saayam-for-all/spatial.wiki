@@ -8,6 +8,44 @@ The minutes of each meeting will be documented and uploaded to the respective re
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA)
 
+## Meeting Date :- Tuesday April 7th, 04:00 PM (PST)
+
+##Meeting Lead :-
+
+Harsha Vasinenku
+
+###Attendees :-
+
+*Bhumi Kakade
+*Harsha Vasinenku
+*Divya Narahari
+
+Agenda
+
+*Review progress on API test case development
+*Update and clean up task board (Kanban/issues)
+*Discuss new feature real-time volunteer location visualization
+*Clarify API requirements for location tracking
+*Assign and track ongoing development tasks
+
+Key Discussion Points
+
+*Test cases for Update Volunteer Location API are completed; next is Find Nearby Volunteers API.
+*Several completed tasks were reviewed and closed (API creation, AWS Lambda deployment).
+*New task created: API test case development and assigned accordingly.
+*Discussion on real-time volunteer tracking feature (not yet started).
+*New API requirement: fetch location data for both volunteers and users.
+*Need to define clear API inputs and outputs before development begins.
+*Some legacy tasks remain unverified and need review before closure.
+*AWS parameter-related task is in progress
+
+Decisions
+
+*Completed tasks will be formally closed during/after review.
+*Backend team will focus on API logic; frontend dependencies separated.
+*Comments/updates must be added to tasks regularly for tracking.
+
+
 ## Meeting Date :- Tuesday March 31st, 04:00 PM (PST)
 
 ## Meeting Lead :- 
