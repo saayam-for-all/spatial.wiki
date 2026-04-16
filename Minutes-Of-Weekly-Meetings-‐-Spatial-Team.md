@@ -8,6 +8,57 @@ The minutes of each meeting will be documented and uploaded to the respective re
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA)
 
+## Meeting Date :- Tuesday April 14th, 04:00 PM (PST)
+
+## Meeting Lead :-
+
+Harsha Vasinenku
+
+### Attendees :-
+
+* Bhumi Kakade
+* Harsha Vasinenku
+* Ashwini Bailangadi
+* Venkata Sai Manikanta Rohan
+
+Agenda
+
+* Review progress on API test case development
+* Update task board and close completed/duplicate tasks
+* Discuss AWS deployment and parameter store work
+* Review progress on real-time volunteer tracking feature
+* Assign tasks to new team members
+
+Key Discussion Points
+
+* Test cases for both APIs (Update Volunteer Location & Find Nearby Volunteers) are completed and tested locally.
+* Code will be moved to test branch and then merged to dev branch; task can be closed after merge.
+* Custom error codes have been updated in backend wiki; pending update in frontend wiki before closure.
+* Duplicate test case task identified and closed.
+* AWS Parameter Store task is completed locally; next step is deployment and testing on AWS Lambda.
+* Clarification needed on proper steps for pushing code to AWS (team to verify process).
+* Documentation is required for AWS-related implementation and testing.
+* Real-time volunteer tracking feature is in progress; API development is nearly complete.
+* Existing implementation works but needs alignment with current Flask-based architecture.
+* Backend responsibility limited to API creation; majority of further work depends on frontend.
+* Some legacy/older tasks require validation before closure.
+
+Decisions
+
+* Tasks will be closed after proper code merge and verification.
+* Duplicate tasks will be removed to maintain clarity.
+* Backend team will align all APIs with consistent architecture (Flask-based).
+* Documentation will be required for AWS-related work.
+* Team member records in wiki will be updated to reflect current team structure.
+
+Next Steps
+
+* Merge completed test cases into test/dev branches and close tasks
+* Complete AWS deployment and validate APIs on Lambda
+* Update frontend wiki with error codes
+* Align real-time tracking API with existing backend architecture
+* Provide documentation for AWS setup and testing
+
 ## Meeting Date :- Tuesday April 7th, 04:00 PM (PST)
 
 ## Meeting Lead :-
