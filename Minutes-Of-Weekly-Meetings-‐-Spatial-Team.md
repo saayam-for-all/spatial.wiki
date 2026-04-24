@@ -8,6 +8,53 @@ The minutes of each meeting will be documented and uploaded to the respective re
 ###  Meeting Schedule
 Team meetings are scheduled on Tuesday (Weekly) - 04:00 PM PST - Pacific Standard Time (USA)
 
+## Meeting Date :- Tuesday April 21st, 04:00 PM (PST)
+
+## Meeting Lead :-
+
+Harsha Vasinenku
+
+### Attendees :-
+
+* Bhumi Kakade
+* Harsha Vasinenku
+* Ashwini Bailangadi
+* Divya Narahari
+
+Agenda
+
+* Review completion of API test cases
+* Discuss AWS Parameter Store implementation and deployment
+* Align API architecture with existing backend structure
+* Review progress on real-time volunteer tracking feature
+* Confirm project status for MVP 1.0
+
+Key Discussion Points
+
+* Test cases for both APIs (Update Volunteer Location & Find Nearby Volunteers) are completed, tested, and the task is closed.
+* Curl-based testing and demo have already been completed successfully.
+* Custom error codes task is almost complete; pending confirmation on where to update before closure.
+* AWS Parameter Store implementation is completed locally; requires support for deployment and testing on AWS Lambda.
+* Need clarification and coordination on deployment steps to AWS.
+* Real-time volunteer tracking API development is completed but needs alignment with existing Flask-based architecture.
+* No new tasks currently assigned; need to identify and assign work to team members.
+* Geospatial team tasks for MVP 1.0 are completed successfully.
+
+Decisions
+
+* Completed API testing task is officially closed.
+* Code changes will be made to align new API with existing architecture.
+* AWS deployment process will be reviewed collaboratively before execution.
+* BA team will handle closure of their tracked tickets.
+
+Next Steps
+
+* Deploy AWS Parameter Store changes and test on Lambda
+* Align real-time tracking API with Flask architecture
+* Confirm and update error codes in required locations
+* Coordinate with frontend team for remaining API integration
+* Inform project manager about completion of geospatial MVP tasks
+
 ## Meeting Date :- Tuesday April 14th, 04:00 PM (PST)
 
 ## Meeting Lead :-
