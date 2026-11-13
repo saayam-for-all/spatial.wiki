@@ -14,7 +14,7 @@ This repository contains the geospatial microservice for **Saayam** (storing vol
    cd spatial
    git checkout dev
    ```
-   All new work should branch from `dev` and open PRs targeting `dev`. See [`docs/BRANCHES.md`](https://github.com/saayam-for-all/spatial/blob/dev/docs/BRANCHES.md) for the full branch policy.
+   All new work should branch from `dev` and open PRs targeting `dev`. See [`docs/BRANCHES.md`](https://github.com/saayam-for-all/spatial/blob/test/docs/BRANCHES.md) for the full branch policy.
 
 2. **Set up your virtual environment & dependencies:**
    ```bash
@@ -27,15 +27,15 @@ This repository contains the geospatial microservice for **Saayam** (storing vol
    ```bash
    pytest test_app.py test_api_security.py
    ```
-   *(Note: `test_location.py` is obsolete and tracked for replacement in [Issue #38](https://github.com/saayam-for-all/spatial/issues/38). See [`docs/testing/BASELINE_W1.md`](https://github.com/saayam-for-all/spatial/blob/dev/docs/testing/BASELINE_W1.md) for details.)*
+   *(Note: `test_location.py` is obsolete and tracked for replacement in [Issue #38](https://github.com/saayam-for-all/spatial/issues/38). See [`docs/testing/BASELINE_W1.md`](https://github.com/saayam-for-all/spatial/blob/test/docs/testing/BASELINE_W1.md) for details.)*
 
 ---
 
-## Key Repository Docs (on `dev`)
+## Key Repository Docs
 
-* **Branch & PR Policy:** [`docs/BRANCHES.md`](https://github.com/saayam-for-all/spatial/blob/dev/docs/BRANCHES.md)
-* **AWS & Deployment Facts:** [`docs/DEPLOYMENT_FACTS.md`](https://github.com/saayam-for-all/spatial/blob/dev/docs/DEPLOYMENT_FACTS.md)
-* **Week 1 Test Baseline:** [`docs/testing/BASELINE_W1.md`](https://github.com/saayam-for-all/spatial/blob/dev/docs/testing/BASELINE_W1.md)
+* **Branch & PR Policy:** [`docs/BRANCHES.md`](https://github.com/saayam-for-all/spatial/blob/test/docs/BRANCHES.md)
+* **AWS & Deployment Facts:** [`docs/DEPLOYMENT_FACTS.md`](https://github.com/saayam-for-all/spatial/blob/test/docs/DEPLOYMENT_FACTS.md)
+* **Week 1 Test Baseline:** [`docs/testing/BASELINE_W1.md`](https://github.com/saayam-for-all/spatial/blob/test/docs/testing/BASELINE_W1.md)
 
 ## Current Project Structure
 
